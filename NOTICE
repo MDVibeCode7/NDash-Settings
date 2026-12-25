@@ -10,3 +10,15 @@ its complete terms.
 NDash is an independent community project. It does not include Hyundai or
 Mobis firmware or system libraries. Optional OEM class names in the
 compile-only declarations identify interfaces supplied by the head unit.
+
+NDash Settings is the standalone backup companion. The notice above
+covers the parent project; this repository includes only the helper,
+shared icons, build and packaging tools, and documentation.
+
+Original project: TheStarLordz (MDVibeCode7) and NDash contributors
+Upstream: https://github.com/MDVibeCode7/NDash-Settings
+Official downloads: https://github.com/MDVibeCode7/NDash-Settings/releases
+
+Credit identifies the origin of this work. It does not imply that the
+original authors published or endorsed a downstream build. See VERIFY.md
+for checksums and signing identity. This notice adds no licence conditions.

@@ -1,6 +1,6 @@
 # Build NDash Settings
 
-This is the standalone source for `one.ndash.settings` 1.0.0 (Android version code 1). The helper code, icons, NEMESIS descriptor and scripts are unchanged from [NDash v0.4.6](https://github.com/MDVibeCode7/NDash/tree/v0.4.6). This checkout builds the helper only. You do not need to clone the dashboard.
+This is the standalone source for `one.ndash.settings` 1.0.0 (Android version code 1). The [v1.0.0 tag](https://github.com/MDVibeCode7/NDash-Settings/tree/v1.0.0) contains the helper as released alongside [NDash v0.4.6](https://github.com/MDVibeCode7/NDash/tree/v0.4.6). This checkout builds the helper only. You do not need to clone the dashboard.
 
 ## Unsigned build
 
@@ -14,7 +14,7 @@ Output: `build/NDash-Settings-1.0.0-unsigned.apk`. This does not sign, install o
 
 ## Compare with the official build
 
-Download the [signed APK](https://github.com/MDVibeCode7/NDash-Settings/releases/download/v1.0.0/NDash-Settings-1.0.0.apk) and verify it against the [published checksums](https://github.com/MDVibeCode7/NDash-Settings/releases/download/v1.0.0/NDash-Settings-1.0.0.sha256). With Python 3 and the Android Build Tools on your path, run:
+Download the [signed APK](https://github.com/MDVibeCode7/NDash-Settings/releases/download/v1.0.0/NDash-Settings-1.0.0.apk) and [check the file hash and signing certificate](VERIFY.md). With Python 3 and the Android Build Tools on your path, run:
 
 ```sh
 apksigner verify --verbose --print-certs NDash-Settings-1.0.0.apk

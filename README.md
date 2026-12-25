@@ -2,7 +2,8 @@
 
 <p align="center">
   <strong>Keep your NDash layout and preferences when you update the dashboard.</strong><br>
-  Optional backup helper for Hyundai Standard Gen5W · Version 1.0.0
+  Optional backup helper for Hyundai Standard Gen5W · Version 1.0.0<br>
+  <sub>By TheStarLordz (<a href="https://github.com/MDVibeCode7">MDVibeCode7</a>) and NDash contributors · <a href="#copyright-and-forks">Copyright and forks</a> · <a href="VERIFY.md">Verify a download</a></sub>
 </p>
 
 <p align="center">
@@ -53,3 +54,15 @@ For the NEMESIS Store, use the [application package](https://github.com/MDVibeCo
 This repository contains the [helper app](radio/), its icons and its [build scripts](scripts/). The `ndash/` directory contains only the shared artwork. The [dashboard](https://github.com/MDVibeCode7/NDash) manages saving and restoring preferences; see its [list of supported settings](https://github.com/MDVibeCode7/NDash/blob/v0.4.11/ndash/src/main/java/one/ndash/RadioSnapshot.java).
 
 [Build instructions](BUILDING.md) · [GPL-3.0-only](LICENSE) · [Copyright notice](NOTICE)
+
+## Copyright and forks
+
+Copyright (C) 2026 TheStarLordz (MDVibeCode7) and NDash contributors.
+
+You can copy, modify and redistribute NDash Settings, including commercially, under [GPL-3.0-only](LICENSE). See the [project notice](NOTICE) for the original credits and scope. If you distribute a copy:
+
+- Preserve the required copyright, licence and no-warranty notices. Include the GPLv3 licence.
+- For a modified version, clearly state that you changed it, give a relevant date and keep the covered work as a whole under GPLv3.
+- For an APK or NEMESIS ZIP, provide the matching **Corresponding Source** under section 6. For a download, one option is to offer the complete source and build scripts alongside it at no extra charge. A link to unmodified upstream code doesn't cover your changes.
+
+**Please label independent builds as unofficial.** Use a distinct name and icon so people can tell who published a build. A simple credit works: “Based on NDash Settings by TheStarLordz (MDVibeCode7) and NDash contributors. This is an unofficial fork.” These branding requests are not extra licence conditions. The [licence](LICENSE), especially sections 4–6, governs redistribution.
